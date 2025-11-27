@@ -1,0 +1,9 @@
+numpy
+pillow
+reportlab
+tensorflow
+python-dotenv
+google-generativeai
+fastapi
+uvicorn
+python-multipart
